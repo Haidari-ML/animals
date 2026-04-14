@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wildlife Detection</title>
+</head>
+
+<body style="margin:0; text-align:center; background:black; color:white;">
+
+  <h3 id="status">Loading...</h3>
+
+  <video id="video" autoplay playsinline style="display:none;"></video>
+
+  <canvas id="canvas"></canvas>
+
+  <!-- ✅ ONNX Runtime -->
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+
+  <script>
+    // 🔥 FORCE SAFARI SAFE MODE
+    ort.env.wasm.numThreads = 1;
+    ort.env.wasm.simd = false;
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
